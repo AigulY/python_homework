@@ -1,0 +1,15 @@
+function: hello_world
+positional parameters: none
+keyword parameters: none
+return: None
+----------------------------------------
+function: any_positional
+positional parameters: [1, 'two', 3.0]
+keyword parameters: none
+return: True
+----------------------------------------
+function: only_keywords
+positional parameters: none
+keyword parameters: {'name': 'Almas', 'course': 'Python100', 'done': True}
+return: <function logger_decorator at 0x0000024C805277F0>
+----------------------------------------
