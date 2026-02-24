@@ -1,0 +1,14 @@
+Task 5: Ethical Web Scraping
+
+1. Which sections of the website are restricted for crawling?
+Wikipedia blocks bots from some areas e.g.:
+- /w/ (internal system pages)
+- /api/ (many API pages)
+- /trap/ (trap pages)
+- /wiki/Special: (special pages, not normal articles)
+
+2. Are there specific rules for certain user agents?
+Yes. Some bots are blocked completely. Also, some bots have extra limits like a crawl delay (they must go slower).
+
+3. Reflect on why websites use robots.txt and write 2-3 sentences explaining its purpose and how it promotes ethical scraping.
+Robots.txt tells bots what they can and cannot visit. It helps protect the website and reduces too many requests. It supports ethical scraping by setting clear rules for scrapers to follow.

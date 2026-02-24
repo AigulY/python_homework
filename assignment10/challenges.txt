@@ -1,0 +1,5 @@
+Challenge 1: My XPath used re:match(), but Selenium does not support that kind of XPath, so I got an InvalidSelectorException.
+Fix: I changed the code to use a normal XPath (//main//a) and then filtered the links in Python with a regex.
+
+Challenge 2: The owasp project page (www-project-top-ten) did not show the A01 - A10 items as visible link text, so my results list was empty and the CSV was empty.
+Fix: I used the owasp Top 10 2025 page (https://owasp.org/Top10/2025/), which lists A01 - A10 as link text, so the script could extract and save all 10 items.

@@ -1,0 +1,12 @@
+Robots.txt check (durhamcountylibrary.org):
+All bots are not allowed to visit /staff/. Many AI bots (e.g. ChatGPT) are blocked from the whole site.
+durhamcounty.bibliocommons.com --> Will check its robots.txt too and follow those rules.
+
+# Task 2: Understanding HTML and the DOM for the Durham Library Site
+
+RESULT_LI_SELECTOR = 'li.cp-search-result-item[data-test-id="searchResultItem"]'
+TITLE_SELECTOR = 'span.title-content'
+AUTHOR_SELECTOR = '.author-link'
+FORMAT_YEAR_SELECTOR = 'div.cp-manifestation-list span.display-info-primary'
+FORMAT_YEAR_CONTAINER_SELECTOR = 'div.cp-manifestation-list'
+
